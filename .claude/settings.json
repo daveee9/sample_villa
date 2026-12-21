@@ -1,0 +1,47 @@
+{
+  "enabledPlugins": { "frontend-design@claude-code-plugins": true },
+  "permissions": {
+    "deny": [
+      "Bash(git push *--force*)",
+      "Bash(git push -f *)",
+      "Bash(git push * -f)",
+      "Bash(git push * -f *)",
+      "Bash(git reset *--hard*)",
+      "Bash(git clean *-*f*)",
+      "Bash(git branch *-D*)",
+      "Bash(git checkout -- .)",
+      "Bash(git rebase *)",
+      "Bash(rm -rf *)",
+      "Bash(rm -fr *)",
+      "Bash(Remove-Item *-Recurse*-Force*)",
+      "Bash(Remove-Item *-Force*-Recurse*)",
+      "PowerShell(git push *--force*)",
+      "PowerShell(git push -f *)",
+      "PowerShell(git push * -f)",
+      "PowerShell(git push * -f *)",
+      "PowerShell(git reset *--hard*)",
+      "PowerShell(git clean *-*f*)",
+      "PowerShell(git branch *-D*)",
+      "PowerShell(git checkout -- .)",
+      "PowerShell(git rebase *)",
+      "PowerShell(rm -rf *)",
+      "PowerShell(rm -fr *)",
+      "PowerShell(Remove-Item *-Recurse*-Force*)",
+      "PowerShell(Remove-Item *-Force*-Recurse*)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git commit *--amend*)",
+      "Bash(prisma migrate reset *)",
+      "Bash(npx prisma migrate reset *)",
+      "Bash(prisma db push *)",
+      "Bash(npx prisma db push *)",
+      "PowerShell(git push *)",
+      "PowerShell(git commit *--amend*)",
+      "PowerShell(prisma migrate reset *)",
+      "PowerShell(npx prisma migrate reset *)",
+      "PowerShell(prisma db push *)",
+      "PowerShell(npx prisma db push *)"
+    ]
+  }
+}
